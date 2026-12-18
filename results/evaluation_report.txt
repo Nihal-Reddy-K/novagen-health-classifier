@@ -1,0 +1,17 @@
+MODEL EVALUATION RESULTS
+
+Accuracy: 0.9241
+Precision: 0.9127
+Recall: 0.9448
+F1 Score: 0.9285
+ROC-AUC: 0.9780
+
+Classification Report:
+              precision    recall  f1-score   support
+
+           0       0.94      0.90      0.92       914
+           1       0.91      0.94      0.93       996
+
+    accuracy                           0.92      1910
+   macro avg       0.93      0.92      0.92      1910
+weighted avg       0.92      0.92      0.92      1910
